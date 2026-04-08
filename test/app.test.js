@@ -1,4 +1,4 @@
-import { saludar, despedir, estadoSistema,sumar } from "../src/app.js";
+import { saludar, despedir, estadoSistema,sumar,restar } from "../src/app.js";
 
 
 function ejecutarPruebas(){
@@ -29,8 +29,20 @@ function ejecutarPruebas(){
         console.log("TEST3 FALLIDO : ", r3);
         fallidas++;
     }
+
+    
+    const r4 = restar(5, 2);
+    if(r4 === 3){
+        console.log("TEST4 PASADO : funcion restar en CodeRider es correcta");
+        pasadas++;
+    } else {
+        console.log("TEST4 FALLIDO : ", r4);
+        fallidas++;
+    }
+    
     console.log("\nPruebas pasadas: ", pasadas, " pasadas, ", fallidas, " fallidas");
     if(fallidas > 0) process.exit(1);
+
 
     
 }
