@@ -1,5 +1,3 @@
-import { version } from "react";
-
 export function saludar(nombre){
     return "hola" + nombre + ", bienvenido a  aplicacion de CodeRider";
 }
@@ -14,4 +12,8 @@ export function estadoSistema(){
         version: "1.0.0",
         message: "El sistema está funcionando correctamente",
     };
+}
+
+export function sumar(a, b){
+    return a + b;
 }

@@ -1,4 +1,4 @@
-import { saludar, despedir, estadoSistema } from "../src/app.js";
+import { saludar, despedir, estadoSistema,sumar } from "../src/app.js";
 
 
 function ejecutarPruebas(){
@@ -21,8 +21,17 @@ function ejecutarPruebas(){
         console.log("TEST2 FALLIDO : ", actualEstado, "en codeRider");
         fallidas++;
     }
+     const r3 = sumar(2, 3);
+    if(r3 === 5){
+        console.log("TEST3 PASADO : funcion sumar en CodeRider es correcta");
+        pasadas++;
+    } else {
+        console.log("TEST3 FALLIDO : ", r3);
+        fallidas++;
+    }
     console.log("\nPruebas pasadas: ", pasadas, " pasadas, ", fallidas, " fallidas");
     if(fallidas > 0) process.exit(1);
+
     
 }
 
