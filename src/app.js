@@ -1,5 +1,3 @@
-import { version } from "react";
-
 export function saludar(nombre){
     return "hola" + nombre + ", bienvenido a  aplicacion de CodeRider";
 }
