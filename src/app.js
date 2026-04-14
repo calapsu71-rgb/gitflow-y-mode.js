@@ -1,3 +1,5 @@
+import { version } from "react";
+
 export function saludar(nombre){
     return "hola" + nombre + ", bienvenido a  aplicacion de CodeRider";
 }
@@ -16,4 +18,13 @@ export function estadoSistema(){
 
 export function sumar(a, b){
     return a + b;
+}
+
+export function healthCheck(){
+    return {
+        status: "ok",
+        timestamp: new Date().toISOString(),
+        servicio: "Stream Flow API",
+        version: "1.0.0",
+    };
 }
